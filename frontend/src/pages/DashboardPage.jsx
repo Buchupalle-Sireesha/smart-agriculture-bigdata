@@ -216,8 +216,8 @@ export function DashboardPage({ onNavigate }) {
           <p className="mb-4 text-xs text-slate-500 dark:text-slate-400">
             Sample count per crop category ({crop_distribution?.length || 0} crops)
           </p>
-          <div className="h-72 w-full">
-            <ResponsiveContainer width="100%" height="100%">
+          <div className="w-full">
+            <ResponsiveContainer width="100%" height={280}>
               <BarChart data={crop_distribution}>
                 <CartesianGrid strokeDasharray="3 3" opacity={0.2} />
                 <XAxis
@@ -229,7 +229,7 @@ export function DashboardPage({ onNavigate }) {
                 />
                 <YAxis tick={{ fontSize: 11 }} />
                 <Tooltip />
-                <Bar dataKey="count" name="Records" fill="#16a34a" radius={[4, 4, 0, 0]} />
+                <Bar dataKey="count" name="Records" fill="#16a34a" radius={[4, 4, 0, 0]} isAnimationActive={false} />
               </BarChart>
             </ResponsiveContainer>
           </div>
@@ -242,17 +242,17 @@ export function DashboardPage({ onNavigate }) {
           <p className="mb-4 text-xs text-slate-500 dark:text-slate-400">
             Global minimum, mean, and maximum nutrient levels (kg/ha)
           </p>
-          <div className="h-72 w-full">
-            <ResponsiveContainer width="100%" height="100%">
+          <div className="w-full">
+            <ResponsiveContainer width="100%" height={280}>
               <BarChart data={nutrientChartData}>
                 <CartesianGrid strokeDasharray="3 3" opacity={0.2} />
                 <XAxis dataKey="nutrient" tick={{ fontSize: 11 }} />
                 <YAxis tick={{ fontSize: 11 }} />
                 <Tooltip />
                 <Legend />
-                <Bar dataKey="Min" fill="#86efac" radius={[4, 4, 0, 0]} />
-                <Bar dataKey="Mean" fill="#16a34a" radius={[4, 4, 0, 0]} />
-                <Bar dataKey="Max" fill="#14532d" radius={[4, 4, 0, 0]} />
+                <Bar dataKey="Min" fill="#86efac" radius={[4, 4, 0, 0]} isAnimationActive={false} />
+                <Bar dataKey="Mean" fill="#16a34a" radius={[4, 4, 0, 0]} isAnimationActive={false} />
+                <Bar dataKey="Max" fill="#14532d" radius={[4, 4, 0, 0]} isAnimationActive={false} />
               </BarChart>
             </ResponsiveContainer>
           </div>
@@ -273,8 +273,8 @@ export function DashboardPage({ onNavigate }) {
             </div>
             <CloudRain className="h-5 w-5 text-sky-500" />
           </div>
-          <div className="h-64 w-full">
-            <ResponsiveContainer width="100%" height="100%">
+          <div className="w-full">
+            <ResponsiveContainer width="100%" height={250}>
               <BarChart data={topRainfallCrops}>
                 <CartesianGrid strokeDasharray="3 3" opacity={0.2} />
                 <XAxis
@@ -291,6 +291,7 @@ export function DashboardPage({ onNavigate }) {
                   name="Avg Rainfall (mm)"
                   fill="#0ea5e9"
                   radius={[4, 4, 0, 0]}
+                  isAnimationActive={false}
                 />
               </BarChart>
             </ResponsiveContainer>
@@ -325,8 +326,8 @@ export function DashboardPage({ onNavigate }) {
             <Thermometer className="h-5 w-5 text-amber-500" />
           </div>
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-            <div className="h-60">
-              <ResponsiveContainer width="100%" height="100%">
+            <div>
+              <ResponsiveContainer width="100%" height={240}>
                 <BarChart data={topTempCrops}>
                   <CartesianGrid strokeDasharray="3 3" opacity={0.2} />
                   <XAxis
@@ -343,12 +344,13 @@ export function DashboardPage({ onNavigate }) {
                     name="Avg Temp (°C)"
                     fill="#f59e0b"
                     radius={[4, 4, 0, 0]}
+                    isAnimationActive={false}
                   />
                 </BarChart>
               </ResponsiveContainer>
             </div>
-            <div className="h-60">
-              <ResponsiveContainer width="100%" height="100%">
+            <div>
+              <ResponsiveContainer width="100%" height={240}>
                 <PieChart>
                   <Pie
                     data={temperature_bands}
@@ -359,6 +361,7 @@ export function DashboardPage({ onNavigate }) {
                     innerRadius={40}
                     outerRadius={70}
                     paddingAngle={3}
+                    isAnimationActive={false}
                   >
                     {temperature_bands?.map((entry, idx) => (
                       <Cell

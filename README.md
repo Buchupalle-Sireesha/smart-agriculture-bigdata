@@ -254,7 +254,18 @@ cd frontend && npm run build
 
 ## 16. Screenshots
 
-Place UI screenshots captured during demonstrations inside `screenshots/` (e.g., `screenshots/dashboard.png`, `screenshots/recommend.png`, `screenshots/analytics.png`, `screenshots/model_performance.png`). Static Matplotlib/Seaborn analytical charts generated during training are saved in `reports/`:
+### Web Application Dashboard (`SMART AGRI ANALYTICS`)
+
+| Page | Preview |
+| :--- | :--- |
+| **1. Home / Dashboard** | ![Home Dashboard](screenshots/01_dashboard.png) |
+| **2. Crop Recommendation** | ![Crop Recommendation](screenshots/02_crop_recommendation.png) |
+| **3. Agricultural Data Analytics** | ![Agricultural Analytics](screenshots/03_agricultural_analytics.png) |
+| **4. Dataset Explorer** | ![Dataset Explorer](screenshots/04_dataset_explorer.png) |
+| **5. Model Performance** | ![Model Performance](screenshots/05_model_performance.png) |
+| **6. About Project** | ![About Project](screenshots/06_about_project.png) |
+
+### Generated Matplotlib & Seaborn Reports (`reports/`)
 - `reports/confusion_matrix.png`
 - `reports/feature_importance.png`
 - `reports/crop_distribution.png`

@@ -115,6 +115,7 @@ export function ModelPerformancePage() {
                   name="Importance"
                   fill="#16a34a"
                   radius={[0, 4, 4, 0]}
+                  isAnimationActive={false}
                 />
               </BarChart>
             </ResponsiveContainer>

@@ -132,9 +132,9 @@ export function AnalyticsPage() {
                 <YAxis tick={{ fontSize: 11 }} />
                 <Tooltip />
                 <Legend />
-                <Bar dataKey="avg_N" name="Avg N" fill="#16a34a" />
-                <Bar dataKey="avg_P" name="Avg P" fill="#0ea5e9" />
-                <Bar dataKey="avg_K" name="Avg K" fill="#f59e0b" />
+                <Bar dataKey="avg_N" name="Avg N" fill="#16a34a" isAnimationActive={false} />
+                <Bar dataKey="avg_P" name="Avg P" fill="#0ea5e9" isAnimationActive={false} />
+                <Bar dataKey="avg_K" name="Avg K" fill="#f59e0b" isAnimationActive={false} />
               </BarChart>
             </ResponsiveContainer>
           </div>
@@ -161,9 +161,9 @@ export function AnalyticsPage() {
                 <YAxis tick={{ fontSize: 11 }} />
                 <Tooltip />
                 <Legend />
-                <Bar dataKey="min_rainfall" name="Min Rain (mm)" fill="#bae6fd" />
-                <Bar dataKey="avg_rainfall" name="Avg Rain (mm)" fill="#0284c7" />
-                <Bar dataKey="max_rainfall" name="Max Rain (mm)" fill="#1e3a8a" />
+                <Bar dataKey="min_rainfall" name="Min Rain (mm)" fill="#bae6fd" isAnimationActive={false} />
+                <Bar dataKey="avg_rainfall" name="Avg Rain (mm)" fill="#0284c7" isAnimationActive={false} />
+                <Bar dataKey="max_rainfall" name="Max Rain (mm)" fill="#1e3a8a" isAnimationActive={false} />
               </BarChart>
             </ResponsiveContainer>
           </div>
@@ -200,6 +200,7 @@ export function AnalyticsPage() {
                   stroke="#f59e0b"
                   strokeWidth={2.5}
                   dot={{ r: 3 }}
+                  isAnimationActive={false}
                 />
                 <Line
                   type="monotone"
@@ -208,6 +209,7 @@ export function AnalyticsPage() {
                   stroke="#10b981"
                   strokeWidth={2.5}
                   dot={{ r: 3 }}
+                  isAnimationActive={false}
                 />
               </LineChart>
             </ResponsiveContainer>
@@ -230,6 +232,7 @@ export function AnalyticsPage() {
                     cy="50%"
                     innerRadius={35}
                     outerRadius={60}
+                    isAnimationActive={false}
                   >
                     {phDist.map((entry, idx) => (
                       <Cell key={entry.category} fill={COLORS[idx % COLORS.length]} />
