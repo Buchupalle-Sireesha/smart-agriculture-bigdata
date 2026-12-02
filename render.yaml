@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: smart-agri-analytics-api
+    env: python
+    buildCommand: pip install -r requirements.txt && python -m backend.run_pipeline
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: PYTHON_VERSION
+        value: 3.12.0

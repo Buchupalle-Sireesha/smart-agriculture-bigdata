@@ -1,0 +1,21 @@
+{
+  "dataset_name": "Crop Recommendation Dataset (Soil NPK & Climate Parameters)",
+  "source_type": "Public Agricultural Dataset (Kaggle / GitHub Mirror)",
+  "source_url": "https://raw.githubusercontent.com/Gladiator07/Harvestify/master/Data-processed/crop_recommendation.csv",
+  "kaggle_reference": "https://www.kaggle.com/datasets/atharvaingle/crop-recommendation-dataset",
+  "is_synthetic": false,
+  "downloaded_at": "2026-12-02T15:16:28.085624+00:00",
+  "raw_rows": 2200,
+  "columns": [
+    "N",
+    "P",
+    "K",
+    "temperature",
+    "humidity",
+    "ph",
+    "rainfall",
+    "label"
+  ],
+  "crop_categories": 22,
+  "description": "2,200 soil and climate observations across 22 crop categories with Nitrogen (N), Phosphorus (P), Potassium (K), temperature, humidity, soil pH, and rainfall features."
+}
